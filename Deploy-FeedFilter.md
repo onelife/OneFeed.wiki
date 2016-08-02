@@ -28,7 +28,7 @@
    3. You may want to rename the default file name.
 5. Modify the following settings in **Setting.gs** (or the script file corresponding to Setting.js)
    * **YOUR_SPREADSHEET_ID**: Please replace with the ID of the Google Sheets file in step 2.
-   * **YOUR_PEEL_APP_ID**: Please replace with the ID of the ArticlePeel app if any of the Peel flags is 1 in step 2.
+   * **YOUR_PEEL_APP_ID**: Please replace with the ID of the [ArticlePeel app] if any of the Peel flags is 1 in step 2.
 6. Publish the project (**Publish -> Deploy as web app...**)
    1. **Execute the app as**: You may select "**Me**" to let the app able to access the Google Sheets in step 2.
    2. **Who has access to the app**: You may select "**Anyone, even anonymous**" to allow other apps or people to access.
@@ -38,3 +38,5 @@
       * A dialog will pop up to let you "**review permissions**". To continue, you have to choose "**allow**".
    2. Paste the web app url into the browser's address bar, append "**feed**" and (optional) "**peel**" (which overrides config) parameters (e.g. ?feed=Example_36kr&peel=1) and go.
    3. If any error occurred, please review Setting.gs or report the issue.
+
+[ArticlePeel app]: Deploy-ArticlePeel
