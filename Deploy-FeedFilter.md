@@ -14,7 +14,7 @@
       | Example_linuxeden | 1 | me@onenote.com | http://www.linuxeden.com/rss.php | category,title | 开源美图,软件更新资讯,每日文章精选,一周文章精选,本周精彩评论
       | Example_36kr | 1 | me@onenote.com | http://36kr.com/feed
 
-      * **Name**: Feed name, not used by code
+      * **Name**: Feed name
       * **Peel**: Peel flag, 1 = Peel, 0 = Not peel
       * **DeliverTo**: Email address to send
       * **Url**: Feed url
