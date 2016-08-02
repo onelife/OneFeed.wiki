@@ -26,7 +26,7 @@
    1. For each js file in folders "**FeedFilter**" and "**Common**", create a new script file (**File -> New -> Script file**) and paste the content.
    2. For each html file in folder "**FeedFilter**", create a new html file (**File -> New -> Html file**) and paste the content.
    3. You may want to rename the default file name.
-5. Modify the following setting in **Setting.gs** (or the script file corresponding to Setting.js)
+5. Modify the following settings in **Setting.gs** (or the script file corresponding to Setting.js)
    * **YOUR_SPREADSHEET_ID**: Please replace with the ID of the Google Sheets file in step 2.
    * **YOUR_PEEL_APP_ID**: Please replace with the ID of the ArticlePeel app if any of the Peel flags is 1 in step 2.
 6. Publish the project (**Publish -> Deploy as web app...**)
@@ -36,5 +36,5 @@
 7. Test
    1. Run the functions whose name start with "test" (e.g. testFetchRss()).
       * A dialog will pop up to let you "**review permissions**". To continue, you have to choose "**allow**".
-   2. Paste the web app url into the browser's address bar, append feed parameter (e.g. ?feed=Example_36kr) and go.
+   2. Paste the web app url into the browser's address bar, append "**feed**" and (optional) "**peel**" (which overrides config) parameters (e.g. ?feed=Example_36kr&peel=1) and go.
    3. If any error occurred, please review Setting.gs or report the issue.
