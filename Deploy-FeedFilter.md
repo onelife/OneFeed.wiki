@@ -9,7 +9,7 @@
       * Sheet named "**Error**"
    2. Following is an example of the content of "Feed" sheet
 
-      | Name | Peel | DeliverTo | Url | Filter | NoList
+      | Name | Peel | DeliverTo | Url | *Filter | *NoList
       | ---|---|---|---|---|---
       | Example_linuxeden | 1 | me@onenote.com | http://www.linuxeden.com/rss.php | category,title | 开源美图,软件更新资讯,每日文章精选,一周文章精选,本周精彩评论
       | Example_36kr | 1 | me@onenote.com | http://36kr.com/feed
